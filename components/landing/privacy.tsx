@@ -7,12 +7,12 @@ export function Privacy() {
     <section
       id={privacy.id}
       aria-labelledby="privacy-heading"
-      className="relative scroll-mt-24 border-y border-[#07091A]/[0.08] bg-home-page py-20 text-[#07091A] md:py-28 lg:py-32"
+      className="relative scroll-mt-24 border-y border-[#07091A]/[0.08] bg-white py-20 text-[#07091A] md:py-28 lg:py-32"
     >
       <Container>
         <div className="grid items-start gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#3352C8]">
+            <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#3A5FDC]">
               {privacy.eyebrow}
             </p>
             <h2
@@ -50,7 +50,7 @@ export function Privacy() {
 
             <a
               href={privacy.link.href}
-              className="group mt-7 inline-flex min-h-11 items-center gap-3 rounded-sm text-sm font-medium text-[#3352C8] underline decoration-[#3A5FDC]/30 underline-offset-8 transition-colors hover:text-[#07091A] hover:decoration-[#07091A]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
+              className="group mt-7 inline-flex min-h-11 items-center gap-3 rounded-sm text-sm font-medium text-[#3A5FDC] underline decoration-[#3A5FDC]/30 underline-offset-8 transition-colors hover:text-[#07091A] hover:decoration-[#07091A]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
             >
               {privacy.link.label}
               <ArrowUpRight
@@ -60,7 +60,7 @@ export function Privacy() {
             </a>
           </div>
 
-          <figure className="min-w-0 overflow-hidden rounded-2xl border border-[#07091A]/10 bg-home-card shadow-[0_20px_50px_-28px_rgba(7,9,26,0.2)]">
+          <figure className="min-w-0 overflow-hidden rounded-2xl border border-[#07091A]/10 bg-[#F5F5F7] shadow-[0_20px_50px_-28px_rgba(7,9,26,0.2)]">
             <figcaption className="flex flex-wrap items-center justify-between gap-2 border-b border-[#07091A]/[0.08] px-5 py-4 sm:px-7">
               <span className="text-xs font-medium text-[#07091A]">
                 Your data, step by step
@@ -94,13 +94,13 @@ export function Privacy() {
                 <h3 className="mb-4 text-sm font-medium text-[#07091A]">
                   Read by the MiniBrief server
                 </h3>
-                <dl className="grid overflow-hidden rounded-xl border border-[#07091A]/10 bg-home-page sm:grid-cols-2">
+                <dl className="grid overflow-hidden rounded-xl border border-[#07091A]/10 bg-white sm:grid-cols-2">
                   <div className="border-b border-[#07091A]/10 p-5 sm:border-b-0 sm:border-r">
                     <dt className="text-[10px] font-medium uppercase tracking-[0.12em] text-[#475569]">
                       Metadata
                     </dt>
                     <dd>
-                      <p className="mt-3 text-[28px] font-medium leading-none tracking-[-0.04em] text-[#3352C8]">
+                      <p className="mt-3 text-[28px] font-medium leading-none tracking-[-0.04em] text-[#3A5FDC]">
                         90 days
                       </p>
                       <p className="mt-2 text-xs font-medium text-[#07091A]">

@@ -18,14 +18,6 @@ export const brandColors = {
   mutedText: "#475569",
 } as const;
 
-/** Cream & Blue, set as --home-* on [data-page="home"] in app/globals.css. Home page only. */
-export const homeColors = {
-  page: "var(--home-page)",
-  band: "var(--home-band)",
-  card: "var(--home-card)",
-  line: "var(--home-line)",
-} as const;
-
 export const WORDMARK = "MiniBrief";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/company/minibrief";

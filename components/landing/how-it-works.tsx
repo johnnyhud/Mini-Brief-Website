@@ -10,11 +10,11 @@ export function HowItWorks() {
   return (
     <Section
       id={howItWorks.id}
-      className="border-b border-[#07091A]/10 bg-home-page text-[#07091A]"
+      className="border-b border-[#07091A]/10 bg-[#F5F5F7] text-[#07091A]"
     >
       <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end lg:gap-12">
         <div className="max-w-2xl">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3352C8]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3A5FDC]">
             {howItWorks.eyebrow}
           </p>
           <h2 className="mt-5 text-[clamp(2.25rem,4.5vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.045em]">
@@ -23,7 +23,7 @@ export function HowItWorks() {
         </div>
         <a
           href={PORTAL_GET_STARTED_URL}
-          className="group inline-flex min-h-12 shrink-0 items-center gap-3 rounded-full border border-[#3A5FDC]/20 bg-home-card px-5 text-sm font-semibold text-[#3352C8] transition-colors hover:border-[#3A5FDC]/50 hover:bg-home-band hover:text-[#07091A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
+          className="group inline-flex min-h-12 shrink-0 items-center gap-3 rounded-full border border-[#3A5FDC]/20 bg-white px-5 text-sm font-semibold text-[#3A5FDC] transition-colors hover:border-[#3A5FDC]/50 hover:bg-[#e9edf8] hover:text-[#07091A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
         >
           Start with your first brief
           <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -43,7 +43,7 @@ export function HowItWorks() {
             >
               <span
                 aria-hidden="true"
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#07091A]/10 bg-home-card text-[#3352C8]"
+                className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#07091A]/10 bg-white text-[#3A5FDC]"
               >
                 <Icon className="h-5 w-5" />
               </span>

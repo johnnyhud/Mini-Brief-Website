@@ -27,12 +27,12 @@ export function Hero() {
           <div>
             <a
               href={hero.crm.href}
-              className="mb-6 inline-flex min-h-9 items-center gap-2 rounded-full border border-[#3352C8]/30 bg-home-card px-4 text-xs font-semibold text-[#3352C8] hover:border-[#3352C8]/60"
+              className="mb-6 inline-flex min-h-9 items-center gap-2 rounded-full border border-[#3A5FDC]/25 bg-white px-4 text-xs font-semibold text-[#3A5FDC] hover:border-[#3A5FDC]/60"
             >
               {hero.crm.label}
               <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
-            <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#3352C8]">
+            <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#3A5FDC]">
               <span
                 aria-hidden="true"
                 className="h-1.5 w-1.5 rounded-full bg-[#3A5FDC]"
@@ -45,7 +45,7 @@ export function Hero() {
             <h1 className="mt-7 text-[clamp(2.25rem,7vw,6rem)] font-medium leading-[1.02] tracking-[-0.065em] text-[#07091A]">
               {hero.h1}
               <br />
-              <span className="text-[#3352C8]">{hero.accent}</span>
+              <span className="text-[#3A5FDC]">{hero.accent}</span>
             </h1>
           </div>
           <div className="max-w-md pb-1 lg:pb-2">
@@ -60,7 +60,7 @@ export function Hero() {
               </a>
               <a
                 href={hero.secondary.href}
-                className="group inline-flex min-h-12 items-center gap-2 rounded-xl px-2 text-sm font-medium text-brand-ink hover:text-[#3352C8]"
+                className="group inline-flex min-h-12 items-center gap-2 rounded-xl px-2 text-sm font-medium text-brand-ink hover:text-[#3A5FDC]"
               >
                 Explore the demo
                 <ArrowDown
@@ -71,7 +71,7 @@ export function Hero() {
             </div>
             <p className="mt-5 flex items-center gap-2 text-xs text-[#475569]">
               <Check
-                className="h-3.5 w-3.5 text-[#3352C8]"
+                className="h-3.5 w-3.5 text-[#3A5FDC]"
                 aria-hidden="true"
               />{" "}
               No separate AI bill.
@@ -98,14 +98,14 @@ export function Hero() {
             className="inline-flex min-h-8 items-center gap-2 rounded text-[#475569] hover:text-brand-ink"
           >
             <ShieldCheck
-              className="h-4 w-4 text-[#3352C8]"
+              className="h-4 w-4 text-[#3A5FDC]"
               aria-hidden="true"
             />
             Message bodies are not stored on our servers.
           </a>
         </div>
 
-        <div className="landing-demo-stage relative mt-9 rounded-[24px] border border-brand-ink/[0.12] bg-home-band p-2.5 shadow-[0_30px_80px_-40px_rgba(58,95,220,0.22)] sm:p-4">
+        <div className="landing-demo-stage relative mt-9 rounded-[24px] border border-brand-ink/[0.12] bg-[#edf1fb] p-2.5 shadow-[0_30px_80px_-40px_rgba(58,95,220,0.22)] sm:p-4">
           <div className="flex flex-wrap items-center justify-between gap-2 px-1 pb-3 pt-0.5 text-[10px] uppercase tracking-[0.16em] text-[#475569] sm:px-2 sm:pb-4 sm:pt-1">
             <span className="inline-flex items-center gap-2">
               <span

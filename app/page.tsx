@@ -27,7 +27,7 @@ export default function HomePage() {
   return (
     <div
       data-page="home"
-      className="flex min-h-screen flex-col bg-home-page text-brand-ink"
+      className="flex min-h-screen flex-col bg-white text-brand-ink"
     >
       <FaqJsonLd />
       <SoftwareApplicationJsonLd />

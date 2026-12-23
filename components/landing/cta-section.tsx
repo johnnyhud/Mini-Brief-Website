@@ -7,11 +7,11 @@ export function CtaSection() {
     <Section className="pb-16 pt-0 md:pb-20 md:pt-0">
       <div
         data-tone="pale"
-        className="relative isolate overflow-hidden rounded-[28px] bg-home-band px-7 py-12 text-[#0a1230] sm:px-12 sm:py-16 lg:px-16"
+        className="relative isolate overflow-hidden rounded-[28px] bg-[#edf1ff] px-7 py-12 text-[#0a1230] sm:px-12 sm:py-16 lg:px-16"
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-36 -z-10 h-[500px] w-[500px] rounded-full border-[70px] border-home-page"
+          className="pointer-events-none absolute -right-24 -top-36 -z-10 h-[500px] w-[500px] rounded-full border-[70px] border-brand-blue/[0.04]"
         />
         <div className="grid items-end gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-20">
           <div>

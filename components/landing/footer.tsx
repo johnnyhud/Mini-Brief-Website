@@ -45,7 +45,7 @@ function LinkColumn({
 
 export function Footer() {
   return (
-    <footer className="overflow-hidden border-t border-brand-ink/10 bg-[var(--home-band,#ffffff)] text-[#07091A]">
+    <footer className="overflow-hidden border-t border-brand-ink/10 bg-[#ffffff] text-[#07091A]">
       <Container className="pt-14 md:pt-16">
         <div className="grid grid-cols-2 gap-x-8 gap-y-10 lg:grid-cols-[1.4fr_0.8fr_0.9fr_0.8fr_1fr]">
           <div className="col-span-2 max-w-xs lg:col-span-1">
@@ -103,9 +103,9 @@ export function Footer() {
         </div>
         <p
           aria-hidden="true"
-          className="-mb-[0.1em] mt-8 select-none text-center text-[clamp(4rem,16.3vw,13rem)] font-semibold leading-[1.06] tracking-[-0.075em] text-[var(--home-page,#e6eaf3)]"
+          className="-mb-[0.1em] mt-8 select-none text-center text-[clamp(4rem,16.3vw,13rem)] font-semibold leading-[1.06] tracking-[-0.075em] text-[#e6eaf3]"
         >
-          MiniBrief<span className="text-[var(--home-card,#cdd6ed)]">.</span>
+          MiniBrief<span className="text-[#cdd6ed]">.</span>
         </p>
       </Container>
     </footer>

@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 const base =
   "landing-action inline-flex min-h-12 items-center justify-center gap-3 rounded-xl px-5 text-sm font-semibold";
 
-/** The home page's two button styles: solid blue, and a cream outline. */
+/** The CRM section's two button styles: solid blue, and a white outline. */
 export function HomeCta({
   href,
   label,
@@ -21,7 +21,7 @@ export function HomeCta({
         base,
         variant === "primary"
           ? "bg-[#3A5FDC] text-white hover:bg-[#3352C8]"
-          : "border border-brand-ink/20 bg-home-card text-brand-ink hover:border-brand-ink/40",
+          : "border border-brand-ink/20 bg-white text-brand-ink hover:border-brand-ink/40",
       )}
     >
       {label}

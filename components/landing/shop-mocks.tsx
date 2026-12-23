@@ -9,15 +9,15 @@ import { HomeCta } from "./home-cta";
  */
 
 const tones = {
-  blue: "bg-[#D5DEF7] text-[#2F4FC0]",
-  green: "bg-[#D5E2C4] text-[#17602F]",
-  amber: "bg-[#F2D9A6] text-[#74430A]",
-  red: "bg-[#EFCFC3] text-[#9C1F14]",
-  plain: "bg-home-band text-[#3D3524]",
+  blue: "bg-[#E3EAFD] text-[#2F4FC0]",
+  green: "bg-[#DDF3E4] text-[#17602F]",
+  amber: "bg-[#FCEBCB] text-[#74430A]",
+  red: "bg-[#FBE0DB] text-[#9C1F14]",
+  plain: "bg-[#ECEEF3] text-[#475569]",
 } as const;
 
 /**
- * The teaser treatment: the drawings sit under a cream frost, with one card
+ * The teaser treatment: the drawings sit under a white frost, with one card
  * inviting a walkthrough. The drawings are decoration, so only the card is
  * exposed to assistive tech.
  */
@@ -27,8 +27,8 @@ export function FrostedPreview({ children }: { children: ReactNode }) {
       <div aria-hidden="true" className="select-none">
         {children}
       </div>
-      <div className="absolute inset-0 z-10 flex items-center justify-center bg-[#E8DFCA]/35 p-4 backdrop-blur-[5px]">
-        <div className="max-w-sm rounded-2xl border border-brand-ink/10 bg-home-card px-6 py-7 text-center shadow-[0_24px_60px_-24px_rgba(7,9,26,0.4)] sm:px-9">
+      <div className="absolute inset-0 z-10 flex items-center justify-center bg-white/35 p-4 backdrop-blur-[5px]">
+        <div className="max-w-sm rounded-2xl border border-brand-ink/10 bg-white px-6 py-7 text-center shadow-[0_24px_60px_-24px_rgba(7,9,26,0.4)] sm:px-9">
           <p className="mb-5 text-xl font-semibold leading-tight tracking-[-0.03em] text-brand-ink">{crm.previewTitle}</p>
           <HomeCta {...crm.walkthrough} variant="primary" />
         </div>
@@ -49,9 +49,9 @@ function Tag({ tone = "plain", children }: { tone?: keyof typeof tones; children
 function Window({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div
-      className="overflow-hidden rounded-[18px] border border-brand-ink/10 bg-home-card text-[13px] text-brand-ink shadow-[0_30px_60px_-30px_rgba(11,21,51,0.28)]"
+      className="overflow-hidden rounded-[18px] border border-brand-ink/10 bg-white text-[13px] text-brand-ink shadow-[0_30px_60px_-30px_rgba(11,21,51,0.28)]"
     >
-      <div className="flex items-center gap-3 border-b border-brand-ink/10 bg-home-page px-4 py-2.5 text-xs text-[#475569]">
+      <div className="flex items-center gap-3 border-b border-brand-ink/10 bg-[#F5F5F7] px-4 py-2.5 text-xs text-[#475569]">
         <span className="flex gap-1.5">
           {[0, 1, 2].map((dot) => (
             <span key={dot} className="h-2.5 w-2.5 rounded-full bg-brand-ink/15" />
@@ -78,9 +78,9 @@ export function OrdersMock() {
       title="Orders"
     >
       <div className="grid md:grid-cols-[180px_minmax(0,1fr)]">
-        <div className="hidden space-y-1 border-r border-brand-ink/10 bg-home-page p-3 text-[#475569] md:block">
+        <div className="hidden space-y-1 border-r border-brand-ink/10 bg-[#F5F5F7] p-3 text-[#475569] md:block">
           {["Inbox", "Quotes", "Orders"].map((item) => (
-            <p key={item} className={cn("rounded-lg px-3 py-2", item === "Orders" && "bg-home-card font-semibold text-brand-ink")}>
+            <p key={item} className={cn("rounded-lg px-3 py-2", item === "Orders" && "bg-white font-semibold text-brand-ink")}>
               {item}
             </p>
           ))}

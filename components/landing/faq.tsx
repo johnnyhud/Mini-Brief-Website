@@ -22,7 +22,7 @@ export function Faq() {
     <Section id={faq.id} className="border-t border-brand-ink/10">
       <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
         <div>
-          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#3352C8]">
+          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#3A5FDC]">
             A few good questions
           </p>
           <h2 className="mt-5 max-w-sm text-4xl font-medium leading-[1.08] tracking-[-0.045em] text-[#07091A] sm:text-5xl">
@@ -33,7 +33,7 @@ export function Faq() {
           </p>
           <a
             href="/security"
-            className="mt-6 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-[#3352C8] hover:text-brand-ink"
+            className="mt-6 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-[#3A5FDC] hover:text-brand-ink"
           >
             Read about your data
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -46,10 +46,10 @@ export function Faq() {
               key={item.q}
               className="group border-b border-brand-ink/10"
             >
-              <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded-sm py-6 text-base font-medium text-[#07091A] [&::-webkit-details-marker]:hidden hover:text-[#3352C8] sm:text-lg">
+              <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded-sm py-6 text-base font-medium text-[#07091A] [&::-webkit-details-marker]:hidden hover:text-[#3A5FDC] sm:text-lg">
                 <span className="flex-1">{item.q}</span>
                 <Plus
-                  className="h-5 w-5 shrink-0 text-[#3352C8] transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
+                  className="h-5 w-5 shrink-0 text-[#3A5FDC] transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
                   aria-hidden="true"
                 />
               </summary>

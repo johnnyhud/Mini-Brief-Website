@@ -28,7 +28,7 @@ export function Problem() {
             <a
               key={item.title}
               href={item.href}
-              className="group flex items-start gap-4 rounded-xl py-5 transition-colors hover:bg-home-band md:px-6 first:md:pl-0 last:md:pr-0"
+              className="group flex items-start gap-4 rounded-xl py-5 transition-colors hover:bg-brand-blue/[0.025] md:px-6 first:md:pl-0 last:md:pr-0"
             >
               <div className="flex-1">
                 <h2 className="text-base font-medium text-[#07091A]">
@@ -39,7 +39,7 @@ export function Problem() {
                 </p>
               </div>
               <ArrowUpRight
-                className="mt-1 h-4 w-4 shrink-0 text-[#64748b] transition-colors group-hover:text-[#3352C8]"
+                className="mt-1 h-4 w-4 shrink-0 text-[#64748b] transition-colors group-hover:text-[#3A5FDC]"
                 aria-hidden="true"
               />
             </a>
