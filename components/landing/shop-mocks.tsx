@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { ArrowRight, Check, Package } from "lucide-react";
+import { crm } from "@/content/home";
 import { cn } from "@/lib/utils";
+import { HomeCta } from "./home-cta";
 
 /**
  * Drawn product windows for the home page. Sample data only: no real or
@@ -15,6 +17,27 @@ const tones = {
   plain: "bg-home-band text-[#3D3524]",
 } as const;
 
+/**
+ * The teaser treatment: the drawings sit under a cream frost, with one card
+ * inviting a walkthrough. The drawings are decoration, so only the card is
+ * exposed to assistive tech.
+ */
+export function FrostedPreview({ children }: { children: ReactNode }) {
+  return (
+    <div className="relative isolate overflow-hidden rounded-[20px]">
+      <div aria-hidden="true" className="select-none">
+        {children}
+      </div>
+      <div className="absolute inset-0 z-10 flex items-center justify-center bg-[#E8DFCA]/35 p-4 backdrop-blur-[5px]">
+        <div className="max-w-sm rounded-2xl border border-brand-ink/10 bg-home-card px-6 py-7 text-center shadow-[0_24px_60px_-24px_rgba(7,9,26,0.4)] sm:px-9">
+          <p className="mb-5 text-xl font-semibold leading-tight tracking-[-0.03em] text-brand-ink">{crm.preview.title}</p>
+          <HomeCta {...crm.preview.cta} variant="primary" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function Tag({ tone = "plain", children }: { tone?: keyof typeof tones; children: ReactNode }) {
   return (
     <span className={cn("inline-block whitespace-nowrap rounded-md px-2 py-0.5 text-[11px] font-semibold", tones[tone])}>
@@ -23,12 +46,10 @@ function Tag({ tone = "plain", children }: { tone?: keyof typeof tones; children
   );
 }
 
-/** One image to assistive tech: the label says what the drawing shows. */
-function Window({ title, label, children }: { title: string; label: string; children: ReactNode }) {
+/** Always rendered inside FrostedPreview, which hides it from assistive tech. */
+function Window({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div
-      role="img"
-      aria-label={label}
       className="overflow-hidden rounded-[18px] border border-brand-ink/10 bg-home-card text-[13px] text-brand-ink shadow-[0_30px_60px_-30px_rgba(11,21,51,0.28)]"
     >
       <div className="flex items-center gap-3 border-b border-brand-ink/10 bg-home-page px-4 py-2.5 text-xs text-[#475569]">
@@ -56,7 +77,6 @@ export function OrdersMock() {
   return (
     <Window
       title="Orders"
-      label="Sample order list in MiniBrief: four jobs with due dates, a Rush flag and a status, next to the team inbox, quotes, warehouse and shipping."
     >
       <div className="grid md:grid-cols-[180px_minmax(0,1fr)]">
         <div className="hidden space-y-1 border-r border-brand-ink/10 bg-home-page p-3 text-[#475569] md:block">
@@ -114,7 +134,6 @@ export function InboxMock() {
   return (
     <Window
       title="Team inbox"
-      label="Sample team inbox: three customer threads with Rush, open and done labels, each linked to an order or quote, and one open thread with an assignee, a due date and a Quote this email button."
     >
       <div className="grid sm:grid-cols-2">
         <div className="border-b border-brand-ink/10 sm:border-b-0 sm:border-r">
@@ -174,7 +193,6 @@ export function CatalogMock() {
   return (
     <Window
       title="Order line"
-      label="Sample order line: a red tee with its print location marked, live stock from S&S Activewear and SanMar, quantities by size, and buttons for the quote PDF and work order."
     >
       <div className="grid gap-5 p-5 sm:grid-cols-2">
         <div className="flex items-center justify-center rounded-2xl border border-brand-ink/10 bg-home-page p-4">
@@ -219,8 +237,7 @@ const boxes = [
 export function BoxesMock() {
   return (
     <Window
-      title="Warehouse map"
-      label="Sample warehouse map: four boxes with their shelf, what is inside, and whether each is received, ready for the press or missing."
+      title="Warehouse"
     >
       <div className="grid gap-3 p-5 sm:grid-cols-2">
         {boxes.map((box) => (
@@ -246,13 +263,12 @@ export function BoxesMock() {
   );
 }
 
-const imported = [["Customer name", "Customer"], ["Order number", "Order"], ["Due date", "Due date"]] as const;
+const shipments = ["Spring tees", "Staff polos", "Crew sweatshirts"];
 
 export function ShippingMock() {
   return (
     <Window
-      title="Shipping and import"
-      label="Sample flow: an order moving from production to packed to shipped, above a preview of a Printavo CSV import matching each column before saving."
+      title="Shipping"
     >
       <div className="p-5">
         <div className="flex items-center gap-2 text-center text-xs font-semibold sm:text-[13px]">
@@ -269,16 +285,11 @@ export function ShippingMock() {
             </span>
           ))}
         </div>
-        <div className="mt-5 rounded-xl border border-brand-ink/10 bg-home-page p-4">
-          <p className="flex flex-wrap items-center justify-between gap-2">
-            <span className="font-semibold">Printavo CSV export</span>
-            <Tag tone="amber">Preview, nothing saved yet</Tag>
-          </p>
-          {imported.map(([from, to]) => (
-            <p key={from} className="mt-3 flex items-center gap-3 border-t border-brand-ink/10 pt-3 text-[#475569]">
-              <span className="flex-1">{from}</span>
-              <ArrowRight className="h-4 w-4 text-[#3A5FDC]" />
-              <span className="flex-1 font-medium text-brand-ink">{to}</span>
+        <div className="mt-5 rounded-xl border border-brand-ink/10 bg-home-page px-4 py-1">
+          {shipments.map((job) => (
+            <p key={job} className="flex items-center justify-between gap-3 border-b border-brand-ink/10 py-3 last:border-b-0">
+              <span className="font-medium">{job}</span>
+              <Tag tone="green">On its way</Tag>
             </p>
           ))}
         </div>

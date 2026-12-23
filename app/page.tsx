@@ -5,7 +5,7 @@ import { Footer } from "@/components/landing/footer";
 import { Founding } from "@/components/landing/founding";
 import { Hero } from "@/components/landing/hero";
 import { Nav } from "@/components/landing/nav";
-import { Pillars } from "@/components/landing/pillars";
+import { Crm } from "@/components/landing/crm";
 import { Switching } from "@/components/landing/switching";
 import { FaqJsonLd, SoftwareApplicationJsonLd } from "@/components/seo/json-ld";
 import { pageMetadata } from "@/lib/seo";
@@ -27,7 +27,7 @@ export default function HomePage() {
       <Nav />
       <main id="main" className="flex-1">
         <Hero />
-        <Pillars />
+        <Crm />
         <Switching />
         <Founding />
         <Faq />

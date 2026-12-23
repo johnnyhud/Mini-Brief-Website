@@ -11,7 +11,7 @@ const APPLY = "Apply as a Founding Shop";
 
 export const nav = {
   anchors: [
-    { label: "Product", href: "#product" },
+    { label: "CRM (Coming Soon)", href: "#crm" },
     { label: "Switching", href: "#switching" },
     { label: "Founding Shops", href: "#founding" },
     { label: "FAQ", href: "#faq" },
@@ -21,45 +21,39 @@ export const nav = {
 } as const;
 
 export const hero = {
+  pill: "MiniBrief CRM · Coming soon",
   eyebrow: "For custom print, embroidery & decorated apparel shops",
   h1: "From customer email to shipped order, in one shop workspace.",
-  sub: "MiniBrief puts your team's inbox and your shop's CRM in one place. Turn a customer email into a quote, pull live S&S Activewear and SanMar products onto the order, print a clean work order, track every box in the warehouse, and ship, without hopping between Outlook, Printavo and spreadsheets.",
+  sub: "MiniBrief brings your team inbox and your apparel shop CRM into one workspace. Stop hopping between Outlook, Printavo and spreadsheets to move a job forward.",
   primary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
   secondary: { label: APPLY, href: "#founding" },
 } as const;
 
-export const pillars = {
-  id: "product",
-  h2: "One workspace, from the first email to the last box.",
-  intro: "Built for the way a decorated apparel shop actually runs.",
-  items: [
-    {
-      title: "Team inbox that starts the job",
-      body: "Shared shop inboxes in Gmail and Outlook, with an assignee, open/done status, Rush and due dates on every thread. Hit Quote this email and the customer's request becomes a quote, with the thread linked to the order.",
-    },
-    {
-      title: "Quotes and orders with live supplier catalogs",
-      body: "Connect your shop's own S&S Activewear and SanMar accounts to see live price, stock and product photos on each order line. Quotes and orders print as sharp, shop-grade PDFs and work orders for the floor.",
-    },
-    {
-      title: "Box-level warehouse tracking",
-      body: "See where every box is: what's received, what's ready for the press, and what's still missing. Scan Station and the warehouse map show what's inside each box.",
-    },
-    {
-      title: "Shipping, and bringing your history with you",
-      body: "Move orders from production to shipped in one flow. Coming from Printavo or spreadsheets? Import customers and orders from a Printavo CSV export or any CSV or Excel file, previewed before anything is saved.",
-    },
+export const crm = {
+  id: "crm",
+  badge: "Coming soon — private early access",
+  h2: "MiniBrief CRM. Built for the shop floor.",
+  intro: "We're rolling out the full CRM to a small group of Founding Shops first. Book a 15-minute walkthrough to see it live.",
+  pillars: [
+    { title: "Email to Quote", body: "Turn customer emails straight into quotes and orders without retyping." },
+    { title: "Live Supplier Catalogs", body: "Pull live garment styles, pricing, and photos right inside the order." },
+    { title: "Floor-Ready Production", body: "Clean quotes, approvals, and work orders built for print and embroidery floors." },
+    { title: "Warehouse & Shipping", body: "Know where every box is and what's ready before a job hits press." },
   ],
+  preview: {
+    title: "Live CRM walkthroughs by invite",
+    cta: { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO },
+  },
 } as const;
 
 export const switching = {
   id: "switching",
   h2: "Built by a shop owner, for shops that have outgrown Printavo and spreadsheets.",
-  body: "MiniBrief comes from running a decorated apparel business, where customer emails, quotes, supplier orders, boxes and shipping lived in different tools. We built the workspace we wanted on our own floor: the email and the order side by side, live supplier data on every line, and every box accounted for.",
+  body: "MiniBrief comes from running a decorated apparel business, where email, quotes, orders and shipping all lived in different tools. We're building the one workspace we wanted on our own floor.",
   points: [
-    "Email and order in one place: no copying details from a thread into a separate CRM.",
-    "Live S&S Activewear and SanMar data on the order, not a stale price sheet.",
-    "Switch without starting over: import your Printavo CSV or spreadsheet export.",
+    "Your email and your orders, side by side.",
+    "Live supplier data, not a stale price sheet.",
+    "Switch without starting over.",
   ],
 } as const;
 

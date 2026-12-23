@@ -1,7 +1,7 @@
 import { hero } from "@/content/home";
 import { HomeCta } from "./home-cta";
 import { Container } from "./section";
-import { OrdersMock } from "./shop-mocks";
+import { FrostedPreview, OrdersMock } from "./shop-mocks";
 
 export function Hero() {
   return (
@@ -13,6 +13,9 @@ export function Hero() {
       <Container>
         <div className="grid items-end gap-8 lg:grid-cols-[1.35fr_1fr] lg:gap-14">
           <div>
+            <p className="mb-5 inline-flex rounded-full border border-[#3352C8]/30 bg-home-card px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#3352C8]">
+              {hero.pill}
+            </p>
             <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase leading-relaxed tracking-[0.18em] text-[#3352C8]">
               <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#3A5FDC]" />
               {hero.eyebrow}
@@ -30,7 +33,9 @@ export function Hero() {
           </div>
         </div>
         <div className="landing-demo-stage mt-12 lg:mt-16">
-          <OrdersMock />
+          <FrostedPreview>
+            <OrdersMock />
+          </FrostedPreview>
         </div>
       </Container>
     </section>

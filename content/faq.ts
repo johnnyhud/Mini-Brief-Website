@@ -16,15 +16,15 @@ export const faq = {
   items: [
     {
       q: "Can my team work from one inbox?",
-      a: "Yes. Your shop's shared Gmail and Outlook inboxes come into one team inbox, where each thread can be assigned, marked open or done, and linked to its quote or order.",
+      a: "Yes. Your shop's shared Gmail and Outlook inboxes come together in one team inbox. Book a 15-min walkthrough to see the full workflow live.",
     },
     {
       q: "Which suppliers does it connect to?",
-      a: "S&S Activewear and SanMar. Each shop connects its own supplier accounts, and live price, stock and product photos show on the order line.",
+      a: "S&S Activewear and SanMar, through your shop's own accounts. Book a 15-min walkthrough to see it live.",
     },
     {
       q: "Can I bring my Printavo data?",
-      a: "Yes. Import customers and orders from a Printavo CSV export, or from any CSV or Excel file. You see a preview before anything is saved.",
+      a: "Yes. Your customers and orders can come with you. Book a 15-min walkthrough and we'll show you how.",
     },
     {
       q: "What does it cost?",
