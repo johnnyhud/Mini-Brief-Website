@@ -3,7 +3,6 @@
  * contact details from lib/brand.ts.
  */
 import { PORTAL_GET_STARTED_URL, PORTAL_SIGN_IN_URL } from "../lib/portal.ts";
-import { FOUNDING_SHOP_MAILTO, WALKTHROUGH_MAILTO } from "../lib/brand.ts";
 import type { ShotKey } from "./shots";
 
 export const nav = {
@@ -41,8 +40,8 @@ export const crm = {
     { title: "Warehouse & Shipping", body: "Know where every box is and what's ready before a job hits press." },
   ],
   previewTitle: "Live CRM walkthroughs by invite",
-  walkthrough: { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO },
-  founding: { label: "Apply as a Founding Shop", href: FOUNDING_SHOP_MAILTO },
+  walkthrough: { label: "Book a 15-min walkthrough", intent: "walkthrough" },
+  founding: { label: "Apply as a Founding Shop", intent: "founding_shop" },
 } as const;
 
 export const inlineCta = {
