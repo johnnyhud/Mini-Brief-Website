@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { metadata as home } from "@/content/home";
+import { Crm } from "@/components/landing/crm";
 import { CtaSection } from "@/components/landing/cta-section";
 import { Different } from "@/components/landing/different";
 import { DemoVideo } from "@/components/landing/demo-video";
@@ -37,6 +38,7 @@ export default function HomePage() {
         <Problem />
         <WhoItsFor />
         <WhatItDoes />
+        <Crm />
         <HowItWorks />
         <Privacy />
         <Security />

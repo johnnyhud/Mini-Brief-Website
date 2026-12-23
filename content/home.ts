@@ -3,11 +3,13 @@
  * contact details from lib/brand.ts.
  */
 import { PORTAL_GET_STARTED_URL, PORTAL_SIGN_IN_URL } from "../lib/portal.ts";
+import { FOUNDING_SHOP_MAILTO, WALKTHROUGH_MAILTO } from "../lib/brand.ts";
 import type { ShotKey } from "./shots";
 
 export const nav = {
   anchors: [
     { label: "Product", href: "#product" },
+    { label: "CRM (Coming Soon)", href: "#crm" },
     { label: "How it works", href: "#how-it-works" },
     { label: "Security", href: "#security" },
     { label: "FAQ", href: "#faq" },
@@ -17,12 +19,30 @@ export const nav = {
 } as const;
 
 export const hero = {
+  crm: { label: "MiniBrief CRM for apparel shops · Coming soon", href: "#crm" },
   eyebrow: "Gmail & Outlook · Now in beta",
   h1: "Less inbox.",
   accent: "More headspace.",
   sub: "Turn Gmail and Outlook into one clear brief. Know what needs you, reply in your own voice, and keep every promise in view.",
   primary: { label: "Get started", href: PORTAL_GET_STARTED_URL },
   secondary: { label: "Try the interactive demo", href: "#interactive-demo" },
+} as const;
+
+/** A teaser on purpose: outcomes only. The detail is for the walkthrough. */
+export const crm = {
+  id: "crm",
+  badge: "Coming soon — private early access",
+  h2: "MiniBrief CRM. Built for the shop floor.",
+  intro: "We're rolling out the full CRM to a small group of Founding Shops first. Book a 15-minute walkthrough to see it live.",
+  pillars: [
+    { title: "Email to Quote", body: "Turn customer emails straight into quotes and orders without retyping." },
+    { title: "Live Supplier Catalogs", body: "Pull live garment styles, pricing, and photos right inside the order." },
+    { title: "Floor-Ready Production", body: "Clean quotes, approvals, and work orders built for print and embroidery floors." },
+    { title: "Warehouse & Shipping", body: "Know where every box is and what's ready before a job hits press." },
+  ],
+  previewTitle: "Live CRM walkthroughs by invite",
+  walkthrough: { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO },
+  founding: { label: "Apply as a Founding Shop", href: FOUNDING_SHOP_MAILTO },
 } as const;
 
 export const inlineCta = {
@@ -208,7 +228,7 @@ export const howItWorks = {
   steps: [
     {
       title: "Create your account",
-      body: "Sign up with your email. Every account starts with a trial.",
+      body: "Sign up with your email. It takes a minute.",
     },
     {
       title: "Connect Gmail or Outlook",
@@ -269,7 +289,7 @@ export const footer = {
 export const metadata = {
   title: "MiniBrief — Your Gmail and Outlook, in one brief",
   description:
-    "MiniBrief reads your Gmail and Outlook, flags what needs a reply, drafts it, and tracks what you promised. Message bodies are not stored on our servers. Now in beta.",
+    "MiniBrief reads your Gmail and Outlook, flags what needs a reply, drafts it, and tracks what you promised. MiniBrief CRM for print and apparel shops is coming soon.",
 } as const;
 
 export interface DemoVideoConfig {

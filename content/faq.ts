@@ -24,8 +24,8 @@ export const faq = {
       a: "Yes. MiniBrief is a web app, so there's nothing to download from an app store. On a computer it opens in any modern browser. On a phone it has its own layout with a bottom tab bar, and on iPhone you can add it to your Home Screen and open it like an app.",
     },
     {
-      q: "Can my team use it on shared inboxes?",
-      a: "Not yet. Today MiniBrief connects the Gmail and Outlook mailboxes you sign into yourself and builds one brief across all of them; a team edition with shared mailboxes is planned.",
+      q: "What is MiniBrief CRM?",
+      a: "One workspace for custom print, embroidery and apparel shops, with your team inbox and your orders together. It's coming soon, and a small group of Founding Shops gets in first. Book a 15-min walkthrough to see it live.",
     },
     {
       q: "Why not just use Gemini or Copilot?",
@@ -34,7 +34,7 @@ export const faq = {
     },
     {
       q: "What does it cost?",
-      a: "Every account starts with a trial. After that, one paid plan unlocks everything. Email michael@minibrief.app and we'll walk you through it.",
+      a: "It depends on what you need. Email michael@minibrief.app and we'll walk you through it.",
     },
     {
       q: "Do I need my own AI key?",

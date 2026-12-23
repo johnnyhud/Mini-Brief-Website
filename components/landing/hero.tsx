@@ -25,6 +25,13 @@ export function Hero() {
       <Container>
         <div className="grid items-end gap-8 lg:grid-cols-[1.4fr_1fr] lg:gap-12">
           <div>
+            <a
+              href={hero.crm.href}
+              className="mb-6 inline-flex min-h-9 items-center gap-2 rounded-full border border-[#3A5FDC]/25 bg-white px-4 text-xs font-semibold text-[#3A5FDC] hover:border-[#3A5FDC]/60"
+            >
+              {hero.crm.label}
+              <ArrowDown className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
             <p className="flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#3A5FDC]">
               <span
                 aria-hidden="true"
