@@ -2,7 +2,6 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { faq } from "../content/faq.ts";
 import { crm, cta, footer, hero, nav } from "../content/home.ts";
-import { FOUNDING_SHOP_MAILTO, WALKTHROUGH_MAILTO } from "./brand.ts";
 import { PORTAL_GET_STARTED_URL, PORTAL_SIGN_IN_URL } from "./portal.ts";
 
 const ctas: ReadonlyArray<{ label: string; href: string }> = [
@@ -34,9 +33,7 @@ test("CTA wording is consistent", () => {
   }
 });
 
-test("the CRM links are the walkthrough and Founding Shop mailtos", () => {
-  assert.deepEqual(crm.walkthrough, { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO });
-  assert.deepEqual(crm.founding, { label: "Apply as a Founding Shop", href: FOUNDING_SHOP_MAILTO });
-  assert.equal(WALKTHROUGH_MAILTO, "mailto:michael@minibrief.app?subject=15-min%20shop%20walkthrough");
-  assert.equal(FOUNDING_SHOP_MAILTO, "mailto:michael@minibrief.app?subject=Founding%20Shop%20application");
+test("the CRM buttons open the lead form with their own intent", () => {
+  assert.deepEqual(crm.walkthrough, { label: "Book a 15-min walkthrough", intent: "walkthrough" });
+  assert.deepEqual(crm.founding, { label: "Apply as a Founding Shop", intent: "founding_shop" });
 });

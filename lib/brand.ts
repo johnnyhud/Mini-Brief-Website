@@ -24,7 +24,3 @@ export const LINKEDIN_URL = "https://www.linkedin.com/company/minibrief";
 
 export const CONTACT_EMAIL = "privacy@minibrief.app";
 export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}`;
-
-/** The CRM section's two links. Swap WALKTHROUGH_MAILTO for a booking URL once there is one. */
-export const WALKTHROUGH_MAILTO = "mailto:michael@minibrief.app?subject=15-min%20shop%20walkthrough";
-export const FOUNDING_SHOP_MAILTO = "mailto:michael@minibrief.app?subject=Founding%20Shop%20application";
