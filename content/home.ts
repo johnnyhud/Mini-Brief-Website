@@ -53,6 +53,10 @@ export const whoItsFor = {
   h2: "Made for work that runs on email.",
   cards: [
     {
+      title: "Print and apparel shops",
+      body: "Quote requests, artwork approvals and supplier confirmations share one inbox. Your morning Brief shows what needs a reply, and the Promise Ledger keeps order follow-ups in view.",
+    },
+    {
       title: "Small professional-services teams",
       body: "Client email is the work. Your morning Brief shows what needs a reply, and the Promise Ledger keeps what you told each client you'd do in view.",
     },
@@ -267,6 +271,7 @@ export const footer = {
   whoItsFor: {
     heading: "Who it's for",
     links: [
+      { label: "Print and apparel shops", href: "/for/print-and-apparel-shops" },
       { label: "Real estate agents", href: "/for/real-estate-agents" },
       { label: "Agencies and consultancies", href: "/for/agencies-and-consultancies" },
       { label: "Trades and local services", href: "/for/trades-and-local-services" },

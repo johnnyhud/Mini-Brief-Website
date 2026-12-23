@@ -9,7 +9,7 @@ export function WhoItsFor() {
       className="border-t border-brand-ink/10 bg-white text-[#07091A]"
     >
       <SectionHeader eyebrow={whoItsFor.eyebrow} title={whoItsFor.h2} tone="light" />
-      <ul role="list" className="mt-12 grid list-none gap-4 md:grid-cols-3">
+      <ul role="list" className="mt-12 grid list-none gap-4 md:grid-cols-2">
         {whoItsFor.cards.map((card) => (
           <li
             key={card.title}
