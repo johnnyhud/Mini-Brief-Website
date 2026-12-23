@@ -39,11 +39,11 @@ export function WhatItDoes() {
   return (
     <Section
       id="product"
-      className="border-y border-[#07091A]/10 bg-white text-[#07091A]"
+      className="border-y border-[#07091A]/10 bg-home-page text-[#07091A]"
     >
       <div className="grid items-end gap-6 lg:grid-cols-[1.4fr_1fr] lg:gap-20">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3A5FDC]">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3352C8]">
             {whatItDoes.eyebrow}
           </p>
           <h2 className="mt-5 max-w-2xl text-[clamp(2.25rem,4.5vw,3.75rem)] font-semibold leading-[1.06] tracking-[-0.045em]">
@@ -80,8 +80,8 @@ export function WhatItDoes() {
               className={cn(
                 "group relative flex min-h-[72px] w-full items-center gap-4 border-b border-[#07091A]/10 px-4 py-4 text-left transition-colors duration-150 focus-visible:z-10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none sm:min-h-[108px] sm:py-5 lg:px-5",
                 active === index
-                  ? "bg-[#e9edf8] text-[#07091A]"
-                  : "text-[#475569] hover:bg-[#F5F5F7] hover:text-[#07091A]",
+                  ? "bg-home-card text-[#07091A]"
+                  : "text-[#475569] hover:bg-home-band hover:text-[#07091A]",
               )}
             >
               <span className="min-w-0 flex-1">
@@ -97,7 +97,7 @@ export function WhatItDoes() {
                 className={cn(
                   "h-4 w-4 shrink-0 transition-colors motion-reduce:transition-none",
                   active === index
-                    ? "text-[#3A5FDC]"
+                    ? "text-[#3352C8]"
                     : "text-[#64748b] group-hover:text-[#475569]",
                 )}
               />
@@ -118,7 +118,7 @@ export function WhatItDoes() {
           tabIndex={0}
           className="min-w-0 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC]"
         >
-          <div className="flex aspect-[1.35] items-center justify-center overflow-hidden rounded-xl border border-[#07091A]/10 bg-[#e9edf8] p-3 sm:p-5 lg:aspect-[1.4] lg:p-6">
+          <div className="flex aspect-[1.35] items-center justify-center overflow-hidden rounded-xl border border-[#07091A]/10 bg-home-card p-3 sm:p-5 lg:aspect-[1.4] lg:p-6">
             <Image
               key={shot.src}
               src={shot.src}
@@ -138,7 +138,7 @@ export function WhatItDoes() {
             </p>
             <a
               href="#interactive-demo"
-              className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-[#3A5FDC] transition-colors hover:text-[#07091A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
+              className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-[#3352C8] transition-colors hover:text-[#07091A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#3A5FDC] motion-reduce:transition-none"
             >
               {whatItDoes.explore}
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

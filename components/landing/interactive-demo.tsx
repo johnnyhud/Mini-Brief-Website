@@ -123,9 +123,9 @@ export function InteractiveDemo() {
       id="interactive-demo"
       data-demo="true"
       aria-label="Try the MiniBrief interactive demo"
-      className="scroll-mt-28 overflow-hidden rounded-2xl border border-brand-ink/10 bg-white text-left text-brand-ink shadow-frame sm:rounded-[22px]"
+      className="scroll-mt-28 overflow-hidden rounded-2xl border border-brand-ink/10 bg-home-card text-left text-brand-ink shadow-frame sm:rounded-[22px]"
     >
-      <div className="flex min-h-14 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-brand-ink/[0.08] bg-[#FCFCFD] px-4 py-3 sm:px-6">
+      <div className="flex min-h-14 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-brand-ink/[0.08] bg-home-card px-4 py-3 sm:px-6">
         <div className="flex items-center gap-2.5">
           <Image
             src="/brand/executive-on-light.svg"
@@ -137,7 +137,7 @@ export function InteractiveDemo() {
           />
           <span className="text-sm font-bold tracking-tight">MiniBrief</span>
         </div>
-        <span className="inline-flex items-center gap-2 rounded-full border border-brand-ink/[0.08] bg-white px-2.5 py-1 text-[11px] font-medium text-[#616879] sm:text-xs">
+        <span className="inline-flex items-center gap-2 rounded-full border border-brand-ink/[0.08] bg-home-card px-2.5 py-1 text-[11px] font-medium text-[#475569] sm:text-xs">
           <span
             aria-hidden="true"
             className="size-1.5 rounded-full bg-brand-blue"
@@ -147,8 +147,8 @@ export function InteractiveDemo() {
       </div>
 
       <div className="flex flex-col lg:flex-row">
-        <aside className="flex shrink-0 flex-col border-b border-brand-ink/[0.08] bg-[#FAFAFC] p-3 lg:w-[188px] lg:border-b-0 lg:border-r lg:p-4">
-          <p className="mb-5 hidden px-2 pt-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#7C8290] lg:block">
+        <aside className="flex shrink-0 flex-col border-b border-brand-ink/[0.08] bg-home-page p-3 lg:w-[188px] lg:border-b-0 lg:border-r lg:p-4">
+          <p className="mb-5 hidden px-2 pt-2 text-[11px] font-semibold uppercase tracking-[0.15em] text-[#475569] lg:block">
             Your workspace
           </p>
           <div
@@ -173,8 +173,8 @@ export function InteractiveDemo() {
                 className={cn(
                   "flex min-h-10 items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-[12px] font-medium transition-colors motion-reduce:transition-none sm:gap-2 sm:text-xs lg:justify-start",
                   activeTab === id
-                    ? "bg-[#EAF0FF] text-brand-blue"
-                    : "text-[#636A7B] hover:bg-brand-ink/[0.04] hover:text-brand-ink",
+                    ? "bg-[#D5DEF7] text-brand-blue"
+                    : "text-[#475569] hover:bg-brand-ink/[0.04] hover:text-brand-ink",
                   focusRing,
                 )}
               >
@@ -193,14 +193,14 @@ export function InteractiveDemo() {
             ))}
           </div>
           <div className="mt-auto hidden px-2 pb-1 pt-12 lg:block">
-            <div className="mb-2 flex items-center gap-1.5 text-[12px] font-medium text-[#505A70]">
+            <div className="mb-2 flex items-center gap-1.5 text-[12px] font-medium text-[#475569]">
               <CircleCheck
                 aria-hidden="true"
                 className="size-3.5 text-brand-blue"
               />{" "}
               You stay in control
             </div>
-            <p className="text-[11px] leading-relaxed text-[#7C8290]">
+            <p className="text-[11px] leading-relaxed text-[#475569]">
               Review every draft.
               <br />
               Make every call.
@@ -225,7 +225,7 @@ export function InteractiveDemo() {
             <div
               role="group"
               aria-label="Filter sample inboxes"
-              className="inline-flex max-w-full flex-wrap gap-0.5 rounded-lg bg-[#F2F3F6] p-1"
+              className="inline-flex max-w-full flex-wrap gap-0.5 rounded-lg bg-home-band p-1"
             >
               {(["All inboxes", "Gmail", "Outlook"] as const).map((option) => (
                 <button
@@ -236,8 +236,8 @@ export function InteractiveDemo() {
                   className={cn(
                     "inline-flex min-h-8 items-center gap-1.5 rounded-md px-2 text-[12px] font-medium transition-colors motion-reduce:transition-none sm:px-2.5",
                     account === option
-                      ? "bg-white text-brand-ink shadow-sm"
-                      : "text-[#636A7B] hover:text-brand-ink",
+                      ? "bg-home-card text-brand-ink shadow-sm"
+                      : "text-[#475569] hover:text-brand-ink",
                     focusRing,
                   )}
                 >
@@ -272,7 +272,7 @@ export function InteractiveDemo() {
               ].map(({ value, label, icon: Icon }) => (
                 <div
                   key={label}
-                  className="rounded-xl border border-brand-ink/[0.07] bg-[#FCFCFD] px-3 py-3 sm:px-4"
+                  className="rounded-xl border border-brand-ink/[0.07] bg-home-card px-3 py-3 sm:px-4"
                 >
                   <div className="mb-1 flex items-center justify-between">
                     <span className="text-xl font-semibold tracking-tight">
@@ -280,10 +280,10 @@ export function InteractiveDemo() {
                     </span>
                     <Icon
                       aria-hidden="true"
-                      className="size-3.5 text-[#969CAB]"
+                      className="size-3.5 text-[#475569]"
                     />
                   </div>
-                  <p className="text-[11px] text-[#636b7e] sm:text-[12px]">
+                  <p className="text-[11px] text-[#475569] sm:text-[12px]">
                     {label}
                   </p>
                 </div>
@@ -293,7 +293,7 @@ export function InteractiveDemo() {
               <div className="min-w-0">
                 <div className="mb-2 flex items-center justify-between">
                   <h3 className="text-xs font-semibold">Start here</h3>
-                  <span className="text-[11px] text-[#636b7e]">
+                  <span className="text-[11px] text-[#475569]">
                     Select a message
                   </span>
                 </div>
@@ -308,8 +308,8 @@ export function InteractiveDemo() {
                       className={cn(
                         "flex w-full items-start gap-2.5 rounded-xl border p-3 text-left transition-colors motion-reduce:transition-none",
                         selected.id === thread.id
-                          ? "border-brand-blue/25 bg-[#F0F4FF]"
-                          : "border-brand-ink/[0.07] bg-white hover:border-brand-blue/20 hover:bg-[#FAFBFF]",
+                          ? "border-brand-blue/25 bg-home-page"
+                          : "border-brand-ink/[0.07] bg-home-card hover:border-brand-blue/20 hover:bg-home-page",
                         focusRing,
                       )}
                     >
@@ -318,8 +318,8 @@ export function InteractiveDemo() {
                         className={cn(
                           "mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full text-[11px] font-semibold",
                           selected.id === thread.id
-                            ? "bg-[#DDE6FF] text-brand-blue"
-                            : "bg-[#F0F1F5] text-[#636b7e]",
+                            ? "bg-[#D5DEF7] text-brand-blue"
+                            : "bg-home-band text-[#475569]",
                         )}
                       >
                         {thread.initials}
@@ -329,14 +329,14 @@ export function InteractiveDemo() {
                           <span className="truncate text-[12px] font-semibold">
                             {thread.sender}
                           </span>
-                          <span className="shrink-0 text-[10px] text-[#636b7e]">
+                          <span className="shrink-0 text-[10px] text-[#475569]">
                             {thread.time}
                           </span>
                         </span>
-                        <span className="mt-0.5 block truncate text-[12px] text-[#495166]">
+                        <span className="mt-0.5 block truncate text-[12px] text-[#475569]">
                           {thread.subject}
                         </span>
-                        <span className="mt-1.5 flex flex-wrap items-center gap-x-1 text-[10px] font-medium text-[#636b7e]">
+                        <span className="mt-1.5 flex flex-wrap items-center gap-x-1 text-[10px] font-medium text-[#475569]">
                           <ProviderLogo
                             provider={thread.account}
                             className="size-3"
@@ -344,7 +344,7 @@ export function InteractiveDemo() {
                           {thread.account}{" "}
                           <span
                             aria-hidden="true"
-                            className="mx-1 text-[#A7ADBA]"
+                            className="mx-1 text-[#475569]"
                           >
                             ·
                           </span>{" "}
@@ -357,7 +357,7 @@ export function InteractiveDemo() {
                           "mt-2 size-3 shrink-0",
                           selected.id === thread.id
                             ? "text-brand-blue"
-                            : "text-[#B7BDCA]",
+                            : "text-[#475569]",
                         )}
                       />
                     </button>
@@ -366,7 +366,7 @@ export function InteractiveDemo() {
               </div>
               <div
                 id={`${instanceId}-thread-details`}
-                className="flex min-w-0 flex-col rounded-xl border border-brand-blue/15 bg-[#F7F9FF] p-4"
+                className="flex min-w-0 flex-col rounded-xl border border-brand-blue/15 bg-home-page p-4"
                 aria-label={`Summary of ${selected.subject}`}
               >
                 <div className="mb-3 flex items-center gap-1.5 text-[11px] font-semibold text-brand-blue">
@@ -376,14 +376,14 @@ export function InteractiveDemo() {
                 <h3 className="mb-2 text-sm font-semibold leading-snug">
                   {selected.subject}
                 </h3>
-                <p className="text-[12px] leading-[1.7] text-[#626B7F]">
+                <p className="text-[12px] leading-[1.7] text-[#475569]">
                   {selected.summary}
                 </p>
                 <div className="mb-4 mt-4 border-t border-brand-blue/10 pt-3">
                   <p className="mb-1 text-[11px] font-semibold text-brand-ink">
                     Your next step
                   </p>
-                  <p className="text-[12px] leading-relaxed text-[#626B7F]">
+                  <p className="text-[12px] leading-relaxed text-[#475569]">
                     {selected.nextStep}
                   </p>
                 </div>
@@ -411,11 +411,11 @@ export function InteractiveDemo() {
             aria-labelledby={`${instanceId}-tab-draft`}
             hidden={activeTab !== "draft"}
           >
-            <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand-ink/[0.07] bg-[#FAFAFC] p-3">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand-ink/[0.07] bg-home-page p-3">
               <div className="min-w-0">
                 <label
                   htmlFor={`${instanceId}-recipient`}
-                  className="mb-1 block text-[11px] font-medium text-[#636b7e]"
+                  className="mb-1 block text-[11px] font-medium text-[#475569]"
                 >
                   Replying to
                 </label>
@@ -435,11 +435,11 @@ export function InteractiveDemo() {
                   ))}
                 </select>
               </div>
-              <span className="text-[11px] text-[#636b7e]">
+              <span className="text-[11px] text-[#475569]">
                 {selected.subject}
               </span>
             </div>
-            <div className="rounded-xl border border-brand-ink/10 bg-white p-4">
+            <div className="rounded-xl border border-brand-ink/10 bg-home-card p-4">
               <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
                 <label
                   htmlFor={`${instanceId}-draft`}
@@ -471,8 +471,8 @@ export function InteractiveDemo() {
                       className={cn(
                         "min-h-8 rounded-md px-2.5 text-[11px] font-medium",
                         draft.tone === tone
-                          ? "bg-[#EAF0FF] text-brand-blue"
-                          : "text-[#636b7e] hover:bg-[#F2F3F6]",
+                          ? "bg-[#D5DEF7] text-brand-blue"
+                          : "text-[#475569] hover:bg-home-band",
                         focusRing,
                       )}
                     >
@@ -489,20 +489,20 @@ export function InteractiveDemo() {
                 }
                 rows={5}
                 className={cn(
-                  "block min-h-[146px] w-full resize-y rounded-lg border border-brand-ink/[0.08] bg-[#FCFCFD] p-3 text-xs leading-[1.8] text-[#495166]",
+                  "block min-h-[146px] w-full resize-y rounded-lg border border-brand-ink/[0.08] bg-home-card p-3 text-xs leading-[1.8] text-[#475569]",
                   focusRing,
                 )}
                 aria-describedby={`${instanceId}-draft-help`}
               />
               <p
                 id={`${instanceId}-draft-help`}
-                className="mt-2 text-[11px] text-[#737B8C]"
+                className="mt-2 text-[11px] text-[#475569]"
               >
                 Edit the words to make them yours. Choosing a tone starts a
                 fresh sample draft.
               </p>
               <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-                <span className="text-[11px] text-[#737B8C]">
+                <span className="text-[11px] text-[#475569]">
                   Demo only · nothing is sent
                 </span>
                 <button
@@ -515,7 +515,7 @@ export function InteractiveDemo() {
                     );
                   }}
                   className={cn(
-                    "inline-flex min-h-9 items-center justify-center gap-2 rounded-lg bg-brand-blue px-4 py-2 text-xs font-semibold text-white hover:bg-brand-blue-hover disabled:cursor-default disabled:bg-[#EAF0FF] disabled:text-brand-blue",
+                    "inline-flex min-h-9 items-center justify-center gap-2 rounded-lg bg-brand-blue px-4 py-2 text-xs font-semibold text-white hover:bg-brand-blue-hover disabled:cursor-default disabled:bg-[#D5DEF7] disabled:text-brand-blue",
                     focusRing,
                   )}
                 >
@@ -536,18 +536,18 @@ export function InteractiveDemo() {
             aria-labelledby={`${instanceId}-tab-promises`}
             hidden={activeTab !== "promises"}
           >
-            <div className="mb-4 flex items-center justify-between gap-3 rounded-xl bg-[#F0F4FF] px-4 py-3">
+            <div className="mb-4 flex items-center justify-between gap-3 rounded-xl bg-home-page px-4 py-3">
               <div>
                 <p className="text-sm font-semibold">
                   {openPromises.length === 0
                     ? "A clean slate. Nicely done."
                     : `${openPromises.length} open ${openPromises.length === 1 ? "promise" : "promises"}`}
                 </p>
-                <p className="mt-1 text-[11px] text-[#626B7F]">
+                <p className="mt-1 text-[11px] text-[#475569]">
                   Small commitments. All accounted for.
                 </p>
               </div>
-              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white text-brand-blue">
+              <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-home-card text-brand-blue">
                 <ListChecks aria-hidden="true" className="size-[18px]" />
               </span>
             </div>
@@ -560,8 +560,8 @@ export function InteractiveDemo() {
                     className={cn(
                       "flex items-start gap-3 rounded-xl border p-3.5",
                       isComplete
-                        ? "border-brand-ink/[0.05] bg-[#FAFAFC]"
-                        : "border-brand-ink/[0.08] bg-white",
+                        ? "border-brand-ink/[0.05] bg-home-page"
+                        : "border-brand-ink/[0.08] bg-home-card",
                     )}
                   >
                     <button
@@ -582,7 +582,7 @@ export function InteractiveDemo() {
                         "mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-lg border",
                         isComplete
                           ? "border-brand-blue bg-brand-blue text-white"
-                          : "border-[#C8CDDA] bg-white text-transparent hover:border-brand-blue hover:text-brand-blue",
+                          : "border-brand-ink/25 bg-home-card text-transparent hover:border-brand-blue hover:text-brand-blue",
                         focusRing,
                       )}
                     >
@@ -593,7 +593,7 @@ export function InteractiveDemo() {
                         <h3
                           className={cn(
                             "text-xs font-semibold",
-                            isComplete && "text-[#737B8C] line-through",
+                            isComplete && "text-[#475569] line-through",
                           )}
                         >
                           {promise.title}
@@ -602,16 +602,16 @@ export function InteractiveDemo() {
                           className={cn(
                             "text-[10px] font-medium",
                             isComplete
-                              ? "text-[#636b7e]"
+                              ? "text-[#475569]"
                               : promise.today
-                                ? "text-[#A66024]"
-                                : "text-[#636b7e]",
+                                ? "text-[#74430A]"
+                                : "text-[#475569]",
                           )}
                         >
                           {isComplete ? "Complete" : promise.due}
                         </span>
                       </div>
-                      <p className="mt-1 flex flex-wrap items-center gap-x-1 text-[11px] text-[#636b7e]">
+                      <p className="mt-1 flex flex-wrap items-center gap-x-1 text-[11px] text-[#475569]">
                         {promise.person} ·
                         <ProviderLogo
                           provider={promise.account}
@@ -619,7 +619,7 @@ export function InteractiveDemo() {
                         />
                         {promise.account}
                       </p>
-                      <p className="mt-2 text-[11px] italic leading-relaxed text-[#737B8C]">
+                      <p className="mt-2 text-[11px] italic leading-relaxed text-[#475569]">
                         {promise.context}
                       </p>
                     </div>
@@ -630,15 +630,15 @@ export function InteractiveDemo() {
           </div>
         </div>
       </div>
-      <div className="flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-brand-ink/[0.08] bg-[#FCFCFD] px-4 py-2.5 sm:px-6">
-        <p className="text-[11px] text-[#636b7e]">
+      <div className="flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-brand-ink/[0.08] bg-home-card px-4 py-2.5 sm:px-6">
+        <p className="text-[11px] text-[#475569]">
           Explore the demo. No inbox connection needed.
         </p>
         <button
           type="button"
           onClick={resetDemo}
           className={cn(
-            "inline-flex min-h-7 items-center gap-1.5 rounded text-[11px] font-medium text-[#626B7F] hover:text-brand-blue",
+            "inline-flex min-h-7 items-center gap-1.5 rounded text-[11px] font-medium text-[#475569] hover:text-brand-blue",
             focusRing,
           )}
         >

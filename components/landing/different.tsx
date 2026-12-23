@@ -29,12 +29,12 @@ export function Different() {
   return (
     <section
       aria-labelledby="different-heading"
-      className="bg-[#F5F5F7] py-20 text-[#07091A] md:py-28 lg:py-32"
+      className="bg-home-band py-20 text-[#07091A] md:py-28 lg:py-32"
     >
       <Container>
         <div className="grid gap-6 lg:grid-cols-[1.3fr_0.7fr] lg:items-end lg:gap-20">
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#3A5FDC]">
+            <p className="text-xs font-medium uppercase tracking-[0.18em] text-[#3352C8]">
               {different.eyebrow}
             </p>
             <h2

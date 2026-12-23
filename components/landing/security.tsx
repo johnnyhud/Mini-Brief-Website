@@ -65,7 +65,7 @@ export function Security() {
       <div
         role="tablist"
         aria-label="Explore MiniBrief security"
-        className="mt-9 grid grid-cols-2 gap-1 rounded-2xl border border-brand-ink/10 bg-[#F5F5F7] p-1 sm:inline-grid"
+        className="mt-9 grid grid-cols-2 gap-1 rounded-2xl border border-brand-ink/10 bg-home-band p-1 sm:inline-grid"
       >
         {security.groups.map((group, index) => (
           <button
@@ -85,7 +85,7 @@ export function Security() {
               "min-h-12 rounded-xl px-3 py-3 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none sm:px-6",
               activeGroup === index
                 ? "bg-[#3A5FDC] text-white shadow-sm"
-                : "text-[#475569] hover:bg-brand-blue/[0.05] hover:text-brand-ink",
+                : "text-[#475569] hover:bg-home-card hover:text-brand-ink",
             )}
           >
             {group.title}
@@ -107,10 +107,10 @@ export function Security() {
               const Icon = icons[g][i % icons[g].length];
               return (
                 <li key={item.title}>
-                  <details className="group rounded-2xl border border-brand-ink/10 bg-[#ffffff] transition-colors open:border-[#3A5FDC]/30 open:bg-[#f0f4ff] hover:border-brand-ink/20 motion-reduce:transition-none">
+                  <details className="group rounded-2xl border border-brand-ink/10 bg-home-card transition-colors open:border-[#3A5FDC]/30 open:bg-home-card hover:border-brand-ink/20 motion-reduce:transition-none">
                     <summary className="flex min-h-24 cursor-pointer list-none items-center gap-4 rounded-2xl p-5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue [&::-webkit-details-marker]:hidden">
                       <span
-                        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#3A5FDC]/10 text-[#3A5FDC]"
+                        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-home-band text-[#3352C8]"
                         aria-hidden="true"
                       >
                         <Icon className="h-5 w-5" />
@@ -133,7 +133,7 @@ export function Security() {
           </ul>
         </div>
       ))}
-      <div className="mt-8 rounded-2xl border border-brand-ink/10 bg-[#F5F5F7] p-5 sm:p-7">
+      <div className="mt-8 rounded-2xl border border-brand-ink/10 bg-home-card p-5 sm:p-7">
         <h3 className="text-xs font-medium uppercase tracking-wider text-[#475569]">
           {security.alsoLead}
         </h3>
@@ -145,7 +145,7 @@ export function Security() {
             <li key={line} className="flex items-start gap-3">
               <Check
                 aria-hidden="true"
-                className="mt-0.5 h-4 w-4 shrink-0 text-[#3A5FDC]"
+                className="mt-0.5 h-4 w-4 shrink-0 text-[#3352C8]"
               />
               {line}
             </li>

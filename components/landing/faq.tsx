@@ -9,7 +9,7 @@ function Answer({ a, link }: FaqItem) {
   return (
     <>
       {a.slice(0, at)}
-      <TextLink href={link.href} tone="light" className="text-[#3352C8]">
+      <TextLink href={link.href} tone="light">
         {link.text}
       </TextLink>
       {a.slice(at + link.text.length)}
@@ -29,7 +29,7 @@ export function Faq() {
             {faq.h2}
           </h2>
           <p className="mt-5 max-w-xs text-base leading-relaxed text-[#475569]">
-            The practical details, before you bring your shop along.
+            The practical details, before you bring your inbox along.
           </p>
           <a
             href="/security"
@@ -46,10 +46,10 @@ export function Faq() {
               key={item.q}
               className="group border-b border-brand-ink/10"
             >
-              <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded-sm py-6 text-base font-medium text-[#07091A] [&::-webkit-details-marker]:hidden hover:text-[#3A5FDC] sm:text-lg">
+              <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded-sm py-6 text-base font-medium text-[#07091A] [&::-webkit-details-marker]:hidden hover:text-[#3352C8] sm:text-lg">
                 <span className="flex-1">{item.q}</span>
                 <Plus
-                  className="h-5 w-5 shrink-0 text-[#3A5FDC] transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
+                  className="h-5 w-5 shrink-0 text-[#3352C8] transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none"
                   aria-hidden="true"
                 />
               </summary>

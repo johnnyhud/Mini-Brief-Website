@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import { metadata as home } from "@/content/home";
+import { Crm } from "@/components/landing/crm";
+import { CtaSection } from "@/components/landing/cta-section";
+import { Different } from "@/components/landing/different";
+import { DemoVideo } from "@/components/landing/demo-video";
 import { Faq } from "@/components/landing/faq";
 import { Footer } from "@/components/landing/footer";
-import { Founding } from "@/components/landing/founding";
 import { Hero } from "@/components/landing/hero";
+import { HowItWorks } from "@/components/landing/how-it-works";
 import { Nav } from "@/components/landing/nav";
-import { Crm } from "@/components/landing/crm";
-import { Switching } from "@/components/landing/switching";
+import { Privacy } from "@/components/landing/privacy";
+import { Problem } from "@/components/landing/problem";
+import { Security } from "@/components/landing/security";
+import { WhatItDoes } from "@/components/landing/what-it-does";
+import { WhoItsFor } from "@/components/landing/who-its-for";
 import { FaqJsonLd, SoftwareApplicationJsonLd } from "@/components/seo/json-ld";
 import { pageMetadata } from "@/lib/seo";
 
@@ -27,10 +34,17 @@ export default function HomePage() {
       <Nav />
       <main id="main" className="flex-1">
         <Hero />
+        <DemoVideo className="mx-auto max-w-6xl px-6 pb-16 md:pb-24" />
+        <Problem />
+        <WhoItsFor />
+        <WhatItDoes />
         <Crm />
-        <Switching />
-        <Founding />
+        <HowItWorks />
+        <Privacy />
+        <Security />
+        <Different />
         <Faq />
+        <CtaSection />
       </main>
       <Footer />
     </div>

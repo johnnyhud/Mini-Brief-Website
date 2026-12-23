@@ -2111,13 +2111,16 @@ html:has([data-page="home"]),
 html:has([data-page="home"]) body {
   background: #E8DFCA;
 }
+/* Small text needs darker tones on cream than on white. */
+[data-page="home"] .text-brand-blue {
+  color: #3352C8;
+}
+[data-page="home"] .text-\[\#64748b\] {
+  color: #475569;
+}
 [data-page="home"] ::selection {
   background: rgba(58, 95, 220, 0.25);
   color: #07091A;
-}
-/* Footer captions need a darker tone on cream. */
-[data-page="home"] footer .text-\[\#64748b\] {
-  color: #475569;
 }
 .landing-hero-grid {
   background-image: linear-gradient(rgba(58, 95, 220, 0.035) 1px, transparent 1px),

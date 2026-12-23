@@ -150,13 +150,13 @@ export function Nav() {
             {nav.signIn.label}
           </a>
           <a
-            href={nav.walkthrough.href}
+            href={nav.getStarted.href}
             className={cn(
               buttonVariants({ variant: "primary", size: "md" }),
-              "hidden rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8] sm:inline-flex",
+              "rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8]",
             )}
           >
-            {nav.walkthrough.label}
+            {nav.getStarted.label}
           </a>
           <button
             ref={menuButtonRef}
@@ -165,7 +165,7 @@ export function Nav() {
             aria-expanded={menuOpen}
             aria-controls={menuId}
             onClick={() => setMenuOpen((open) => !open)}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-ink/15 bg-home-card transition-colors hover:border-brand-ink/30 hover:text-[#3A5FDC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none lg:hidden"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-ink/15 bg-home-card transition-colors hover:border-brand-ink/30 hover:text-[#3352C8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none lg:hidden"
           >
             {menuOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -211,15 +211,6 @@ export function Nav() {
                   className={cn(navLink, "w-full text-base")}
                 >
                   {nav.signIn.label}
-                </a>
-                <a
-                  href={nav.walkthrough.href}
-                  className={cn(
-                    buttonVariants({ variant: "primary", size: "md" }),
-                    "mt-2 w-full rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8] sm:hidden",
-                  )}
-                >
-                  {nav.walkthrough.label}
                 </a>
               </li>
             </ul>

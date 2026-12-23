@@ -6,29 +6,29 @@ import { PORTAL_GET_STARTED_URL, PORTAL_SIGN_IN_URL } from "../lib/portal.ts";
 import { FOUNDING_SHOP_MAILTO, WALKTHROUGH_MAILTO } from "../lib/brand.ts";
 import type { ShotKey } from "./shots";
 
-const WALKTHROUGH = "Book a 15-min shop walkthrough";
-const APPLY = "Apply as a Founding Shop";
-
 export const nav = {
   anchors: [
+    { label: "Product", href: "#product" },
     { label: "CRM (Coming Soon)", href: "#crm" },
-    { label: "Switching", href: "#switching" },
-    { label: "Founding Shops", href: "#founding" },
+    { label: "How it works", href: "#how-it-works" },
+    { label: "Security", href: "#security" },
     { label: "FAQ", href: "#faq" },
   ],
   signIn: { label: "Sign in", href: PORTAL_SIGN_IN_URL },
-  walkthrough: { label: "Book a walkthrough", href: WALKTHROUGH_MAILTO },
+  getStarted: { label: "Get started", href: PORTAL_GET_STARTED_URL },
 } as const;
 
 export const hero = {
-  pill: "MiniBrief CRM · Coming soon",
-  eyebrow: "For custom print, embroidery & decorated apparel shops",
-  h1: "From customer email to shipped order, in one shop workspace.",
-  sub: "MiniBrief brings your team inbox and your apparel shop CRM into one workspace. Stop hopping between tools to move a job forward.",
-  primary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
-  secondary: { label: APPLY, href: "#founding" },
+  crm: { label: "MiniBrief CRM for apparel shops · Coming soon", href: "#crm" },
+  eyebrow: "Gmail & Outlook · Now in beta",
+  h1: "Less inbox.",
+  accent: "More headspace.",
+  sub: "Turn Gmail and Outlook into one clear brief. Know what needs you, reply in your own voice, and keep every promise in view.",
+  primary: { label: "Get started", href: PORTAL_GET_STARTED_URL },
+  secondary: { label: "Try the interactive demo", href: "#interactive-demo" },
 } as const;
 
+/** A teaser on purpose: outcomes only. The detail is for the walkthrough. */
 export const crm = {
   id: "crm",
   badge: "Coming soon — private early access",
@@ -40,25 +40,10 @@ export const crm = {
     { title: "Floor-Ready Production", body: "Clean quotes, approvals, and work orders built for print and embroidery floors." },
     { title: "Warehouse & Shipping", body: "Know where every box is and what's ready before a job hits press." },
   ],
-  preview: {
-    title: "Live CRM walkthroughs by invite",
-    cta: { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO },
-  },
+  previewTitle: "Live CRM walkthroughs by invite",
+  walkthrough: { label: "Book a 15-min walkthrough", href: WALKTHROUGH_MAILTO },
+  founding: { label: "Apply as a Founding Shop", href: FOUNDING_SHOP_MAILTO },
 } as const;
-
-export const switching = {
-  id: "switching",
-  h2: "Built by a shop owner, for shops that have outgrown spreadsheets.",
-  body: "MiniBrief comes from running a decorated apparel business, where email, quotes, orders and shipping all lived in different tools. We're building the one workspace we wanted on our own floor.",
-  points: [
-    "Your email and your orders, side by side.",
-    "Live supplier data, not a stale price sheet.",
-    "Switch without starting over.",
-  ],
-} as const;
-
-/** The portal signup link the guide and /for pages end on. Not used on the home page. */
-export const getStarted = { label: "Get started", href: PORTAL_GET_STARTED_URL } as const;
 
 export const inlineCta = {
   label: "Get started",
@@ -243,7 +228,7 @@ export const howItWorks = {
   steps: [
     {
       title: "Create your account",
-      body: "Sign up with your email. Every account starts with a trial.",
+      body: "Sign up with your email. It takes a minute.",
     },
     {
       title: "Connect Gmail or Outlook",
@@ -259,16 +244,6 @@ export const howItWorks = {
 // The FAQ lives in ./faq.ts so tests can import it without the "@/" alias.
 export { faq, type FaqItem } from "./faq.ts";
 
-export const founding = {
-  id: "founding",
-  h2: "Become a Founding Shop.",
-  body: "We're onboarding a small group of print, embroidery and apparel shops first. Founding Shops get a hands-on setup, help bringing over their customers and orders, and a direct line to the founders as we build.",
-  primary: { label: APPLY, href: FOUNDING_SHOP_MAILTO },
-  secondary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
-  note: "No commitment. We'll show you your own workflow in 15 minutes.",
-} as const;
-
-/** /why-minibrief closes on this; the home page no longer does. */
 export const cta = {
   h2: "Make room for the work that matters.",
   body: "MiniBrief is in beta for Gmail and Outlook. Create an account, connect a mailbox, and your first brief is minutes away.",
@@ -276,17 +251,18 @@ export const cta = {
 } as const;
 
 export const footer = {
-  tagline: "Mail + CRM for custom print, embroidery and decorated apparel shops.",
+  tagline: "Email for Gmail and Outlook, private by design. Message bodies are not stored on our servers.",
   product: {
     heading: "Product",
     links: [
+      { label: "How it works", href: "#how-it-works" },
       { label: "FAQ", href: "#faq" },
       { label: "How it works, step by step", href: "/how-it-works" },
       { label: "Why MiniBrief", href: "/why-minibrief" },
       { label: "Guides", href: "/guides" },
       { label: "Changelog", href: "/changelog" },
       { label: "Sign in", href: PORTAL_SIGN_IN_URL },
-      { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
+      { label: "Get started", href: PORTAL_GET_STARTED_URL },
     ],
   },
   whoItsFor: {
@@ -311,9 +287,9 @@ export const footer = {
 } as const;
 
 export const metadata = {
-  title: "MiniBrief: Mail + CRM for print and apparel shops",
+  title: "MiniBrief — Your Gmail and Outlook, in one brief",
   description:
-    "Your team inbox and your shop's CRM in one workspace, for custom print, embroidery and apparel shops. MiniBrief CRM is coming soon. Book a 15-min walkthrough to see it live.",
+    "MiniBrief reads your Gmail and Outlook, flags what needs a reply, drafts it, and tracks what you promised. MiniBrief CRM for print and apparel shops is coming soon.",
 } as const;
 
 export interface DemoVideoConfig {
