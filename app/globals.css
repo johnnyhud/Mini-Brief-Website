@@ -2101,16 +2101,23 @@ details[open] .faq-chevron {
 }
 
 /* Homepage design system, scoped away from account and policy pages. */
+[data-page="home"] {
+  --home-page: #E8DFCA;
+  --home-band: #E1D7BF;
+  --home-card: #F0E8D5;
+  --home-line: #DFD5BD;
+}
 html:has([data-page="home"]),
 html:has([data-page="home"]) body {
-  background: #ffffff;
+  background: #E8DFCA;
 }
 [data-page="home"] ::selection {
-  background: #dce5ff;
-  color: #0a1230;
+  background: rgba(58, 95, 220, 0.25);
+  color: #07091A;
 }
-.landing-hero {
-  background: radial-gradient(ellipse 68% 52% at 80% 5%, rgba(58, 95, 220, 0.07), transparent 80%);
+/* Footer captions need a darker tone on cream. */
+[data-page="home"] footer .text-\[\#64748b\] {
+  color: #475569;
 }
 .landing-hero-grid {
   background-image: linear-gradient(rgba(58, 95, 220, 0.035) 1px, transparent 1px),

@@ -18,9 +18,21 @@ export const brandColors = {
   mutedText: "#475569",
 } as const;
 
+/** Cream & Blue, set as --home-* on [data-page="home"] in app/globals.css. Home page only. */
+export const homeColors = {
+  page: "var(--home-page)",
+  band: "var(--home-band)",
+  card: "var(--home-card)",
+  line: "var(--home-line)",
+} as const;
+
 export const WORDMARK = "MiniBrief";
 
 export const LINKEDIN_URL = "https://www.linkedin.com/company/minibrief";
 
 export const CONTACT_EMAIL = "privacy@minibrief.app";
 export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}`;
+
+/** The home page's two calls to action. Swap WALKTHROUGH_MAILTO for a booking URL once there is one. */
+export const WALKTHROUGH_MAILTO = "mailto:michael@minibrief.app?subject=15-min%20shop%20walkthrough";
+export const FOUNDING_SHOP_MAILTO = "mailto:michael@minibrief.app?subject=Founding%20Shop%20application";

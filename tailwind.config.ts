@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss";
-import { brandColors } from "./lib/brand";
+import { brandColors, homeColors } from "./lib/brand";
 
 // Inter, vendored; app/layout.tsx sets --font-inter on <html>.
 const inter = ["var(--font-inter)", "Inter", "system-ui", "sans-serif"];
@@ -38,6 +38,7 @@ const config: Config = {
         },
         // The light set the home page is built on (lib/brand.ts). Prefixed
         // because `ink` above is already taken by the dark set.
+        home: homeColors,
         brand: {
           ink: brandColors.ink,
           blue: brandColors.blue,

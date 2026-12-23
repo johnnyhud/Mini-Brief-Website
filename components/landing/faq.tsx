@@ -9,7 +9,7 @@ function Answer({ a, link }: FaqItem) {
   return (
     <>
       {a.slice(0, at)}
-      <TextLink href={link.href} tone="light">
+      <TextLink href={link.href} tone="light" className="text-[#3352C8]">
         {link.text}
       </TextLink>
       {a.slice(at + link.text.length)}
@@ -22,18 +22,18 @@ export function Faq() {
     <Section id={faq.id} className="border-t border-brand-ink/10">
       <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
         <div>
-          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#3A5FDC]">
+          <p className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#3352C8]">
             A few good questions
           </p>
           <h2 className="mt-5 max-w-sm text-4xl font-medium leading-[1.08] tracking-[-0.045em] text-[#07091A] sm:text-5xl">
             {faq.h2}
           </h2>
           <p className="mt-5 max-w-xs text-base leading-relaxed text-[#475569]">
-            The practical details, before you bring your inbox along.
+            The practical details, before you bring your shop along.
           </p>
           <a
             href="/security"
-            className="mt-6 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-[#3A5FDC] hover:text-brand-ink"
+            className="mt-6 inline-flex min-h-11 items-center gap-2 rounded text-sm font-medium text-[#3352C8] hover:text-brand-ink"
           >
             Read about your data
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

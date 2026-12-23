@@ -7,7 +7,7 @@ import { Section } from "@/components/landing/section";
 import { TextLink } from "@/components/landing/link";
 import { GuideFaqJsonLd } from "@/components/seo/json-ld";
 import { Button } from "@/components/ui/button";
-import { hero } from "@/content/home";
+import { getStarted } from "@/content/home";
 import type { GuideBlock } from "@/lib/guides";
 import { pageMetadata } from "@/lib/seo";
 import { getSiteGuide, siteGuides } from "@/lib/site-guides";
@@ -126,7 +126,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
             </p>
             <div className="mt-8">
               <Button asChild size="lg">
-                <a href={hero.primary.href}>{hero.primary.label}</a>
+                <a href={getStarted.href}>{getStarted.label}</a>
               </Button>
             </div>
           </article>

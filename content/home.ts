@@ -3,27 +3,68 @@
  * contact details from lib/brand.ts.
  */
 import { PORTAL_GET_STARTED_URL, PORTAL_SIGN_IN_URL } from "../lib/portal.ts";
+import { FOUNDING_SHOP_MAILTO, WALKTHROUGH_MAILTO } from "../lib/brand.ts";
 import type { ShotKey } from "./shots";
+
+const WALKTHROUGH = "Book a 15-min shop walkthrough";
+const APPLY = "Apply as a Founding Shop";
 
 export const nav = {
   anchors: [
     { label: "Product", href: "#product" },
-    { label: "How it works", href: "#how-it-works" },
-    { label: "Security", href: "#security" },
+    { label: "Switching", href: "#switching" },
+    { label: "Founding Shops", href: "#founding" },
     { label: "FAQ", href: "#faq" },
   ],
   signIn: { label: "Sign in", href: PORTAL_SIGN_IN_URL },
-  getStarted: { label: "Get started", href: PORTAL_GET_STARTED_URL },
+  walkthrough: { label: "Book a walkthrough", href: WALKTHROUGH_MAILTO },
 } as const;
 
 export const hero = {
-  eyebrow: "Gmail & Outlook · Now in beta",
-  h1: "Less inbox.",
-  accent: "More headspace.",
-  sub: "Turn Gmail and Outlook into one clear brief. Know what needs you, reply in your own voice, and keep every promise in view.",
-  primary: { label: "Get started", href: PORTAL_GET_STARTED_URL },
-  secondary: { label: "Try the interactive demo", href: "#interactive-demo" },
+  eyebrow: "For custom print, embroidery & decorated apparel shops",
+  h1: "From customer email to shipped order, in one shop workspace.",
+  sub: "MiniBrief puts your team's inbox and your shop's CRM in one place. Turn a customer email into a quote, pull live S&S Activewear and SanMar products onto the order, print a clean work order, track every box in the warehouse, and ship, without hopping between Outlook, Printavo and spreadsheets.",
+  primary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
+  secondary: { label: APPLY, href: "#founding" },
 } as const;
+
+export const pillars = {
+  id: "product",
+  h2: "One workspace, from the first email to the last box.",
+  intro: "Built for the way a decorated apparel shop actually runs.",
+  items: [
+    {
+      title: "Team inbox that starts the job",
+      body: "Shared shop inboxes in Gmail and Outlook, with an assignee, open/done status, Rush and due dates on every thread. Hit Quote this email and the customer's request becomes a quote, with the thread linked to the order.",
+    },
+    {
+      title: "Quotes and orders with live supplier catalogs",
+      body: "Connect your shop's own S&S Activewear and SanMar accounts to see live price, stock and product photos on each order line. Quotes and orders print as sharp, shop-grade PDFs and work orders for the floor.",
+    },
+    {
+      title: "Box-level warehouse tracking",
+      body: "See where every box is: what's received, what's ready for the press, and what's still missing. Scan Station and the warehouse map show what's inside each box.",
+    },
+    {
+      title: "Shipping, and bringing your history with you",
+      body: "Move orders from production to shipped in one flow. Coming from Printavo or spreadsheets? Import customers and orders from a Printavo CSV export or any CSV or Excel file, previewed before anything is saved.",
+    },
+  ],
+} as const;
+
+export const switching = {
+  id: "switching",
+  h2: "Built by a shop owner, for shops that have outgrown Printavo and spreadsheets.",
+  body: "MiniBrief comes from running a decorated apparel business, where customer emails, quotes, supplier orders, boxes and shipping lived in different tools. We built the workspace we wanted on our own floor: the email and the order side by side, live supplier data on every line, and every box accounted for.",
+  points: [
+    "Email and order in one place: no copying details from a thread into a separate CRM.",
+    "Live S&S Activewear and SanMar data on the order, not a stale price sheet.",
+    "Switch without starting over: import your Printavo CSV or spreadsheet export.",
+  ],
+} as const;
+
+/** The portal signup link the guide and /for pages end on. Not used on the home page. */
+export const getStarted = { label: "Get started", href: PORTAL_GET_STARTED_URL } as const;
 
 export const inlineCta = {
   label: "Get started",
@@ -224,6 +265,16 @@ export const howItWorks = {
 // The FAQ lives in ./faq.ts so tests can import it without the "@/" alias.
 export { faq, type FaqItem } from "./faq.ts";
 
+export const founding = {
+  id: "founding",
+  h2: "Become a Founding Shop.",
+  body: "We're onboarding a small group of print, embroidery and apparel shops first. Founding Shops get a hands-on setup, help bringing over their customers and orders, and a direct line to the founders as we build.",
+  primary: { label: APPLY, href: FOUNDING_SHOP_MAILTO },
+  secondary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
+  note: "No commitment. We'll show you your own workflow in 15 minutes.",
+} as const;
+
+/** /why-minibrief closes on this; the home page no longer does. */
 export const cta = {
   h2: "Make room for the work that matters.",
   body: "MiniBrief is in beta for Gmail and Outlook. Create an account, connect a mailbox, and your first brief is minutes away.",
@@ -231,18 +282,17 @@ export const cta = {
 } as const;
 
 export const footer = {
-  tagline: "Email for Gmail and Outlook, private by design. Message bodies are not stored on our servers.",
+  tagline: "Mail + CRM for custom print, embroidery and decorated apparel shops.",
   product: {
     heading: "Product",
     links: [
-      { label: "How it works", href: "#how-it-works" },
       { label: "FAQ", href: "#faq" },
       { label: "How it works, step by step", href: "/how-it-works" },
       { label: "Why MiniBrief", href: "/why-minibrief" },
       { label: "Guides", href: "/guides" },
       { label: "Changelog", href: "/changelog" },
       { label: "Sign in", href: PORTAL_SIGN_IN_URL },
-      { label: "Get started", href: PORTAL_GET_STARTED_URL },
+      { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
     ],
   },
   whoItsFor: {
@@ -267,9 +317,9 @@ export const footer = {
 } as const;
 
 export const metadata = {
-  title: "MiniBrief — Your Gmail and Outlook, in one brief",
+  title: "MiniBrief: Mail + CRM for print and apparel shops",
   description:
-    "MiniBrief reads your Gmail and Outlook, flags what needs a reply, drafts it, and tracks what you promised. Message bodies are not stored on our servers. Now in beta.",
+    "The team inbox, quotes, orders, live S&S Activewear and SanMar catalogs, work orders, warehouse and shipping for custom print, embroidery and apparel shops, in one workspace.",
 } as const;
 
 export interface DemoVideoConfig {

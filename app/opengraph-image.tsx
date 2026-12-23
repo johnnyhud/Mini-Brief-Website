@@ -1,10 +1,10 @@
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { hero, metadata } from "@/content/home";
 import { WORDMARK } from "@/lib/brand";
 
-export const alt = metadata.title;
+// The site-wide card shows the Mail brief; its words belong to this artwork, not the home page.
+export const alt = "MiniBrief — Your Gmail and Outlook, in one brief";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -114,9 +114,9 @@ export default async function OpengraphImage() {
             width: 620,
           }}
         >
-          <div style={{ display: "flex" }}>{hero.h1}</div>
+          <div style={{ display: "flex" }}>Less inbox.</div>
           <div style={{ display: "flex", color: "#3A5FDC" }}>
-            {hero.accent}
+            More headspace.
           </div>
         </div>
 
@@ -158,7 +158,7 @@ export default async function OpengraphImage() {
               fontWeight: 600,
             }}
           >
-            {hero.primary.label}
+            Get started
             <span style={{ fontSize: 21 }}>↗</span>
           </div>
           <div style={{ display: "flex", fontSize: 15, color: "#475569" }}>

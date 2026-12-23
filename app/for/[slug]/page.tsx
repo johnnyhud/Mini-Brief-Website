@@ -7,7 +7,7 @@ import { Section } from "@/components/landing/section";
 import { TextLink } from "@/components/landing/link";
 import { Button } from "@/components/ui/button";
 import { segmentClosing } from "@/content/for";
-import { hero } from "@/content/home";
+import { getStarted } from "@/content/home";
 import { pageMetadata } from "@/lib/seo";
 import { getSiteGuide } from "@/lib/site-guides";
 import { getSiteSegment, siteSegments } from "@/lib/site-segments";
@@ -82,7 +82,7 @@ export default async function SegmentPage({ params }: { params: Promise<Params> 
             </p>
             <div className="mt-8">
               <Button asChild size="lg">
-                <a href={hero.primary.href}>{hero.primary.label}</a>
+                <a href={getStarted.href}>{getStarted.label}</a>
               </Button>
             </div>
           </article>

@@ -9,7 +9,7 @@ import { Container } from "./section";
 import { cn } from "@/lib/utils";
 
 const navLink =
-  "inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium text-[#475569] transition-colors hover:bg-brand-blue/[0.04] hover:text-brand-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none";
+  "inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-medium text-[#475569] transition-colors hover:bg-home-band hover:text-brand-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none";
 
 export function Nav() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -119,7 +119,7 @@ export function Nav() {
       onClickCapture={(event) => {
         if ((event.target as HTMLElement).closest("a")) setMenuOpen(false);
       }}
-      className="sticky top-0 z-40 border-b border-brand-ink/[0.08] bg-[#ffffff]/95 text-[#07091A] backdrop-blur-md"
+      className="sticky top-0 z-40 border-b border-brand-ink/[0.08] bg-home-page text-[#07091A]"
     >
       <Container className="flex h-16 items-center justify-between gap-2 sm:gap-4">
         <Logo />
@@ -135,7 +135,7 @@ export function Nav() {
                   className={cn(
                     navLink,
                     activeSection === item.href &&
-                      "bg-brand-blue/[0.06] text-[#3A5FDC]",
+                      "bg-home-band text-[#3352C8]",
                   )}
                 >
                   {item.label}
@@ -150,13 +150,13 @@ export function Nav() {
             {nav.signIn.label}
           </a>
           <a
-            href={nav.getStarted.href}
+            href={nav.walkthrough.href}
             className={cn(
               buttonVariants({ variant: "primary", size: "md" }),
-              "rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8]",
+              "hidden rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8] sm:inline-flex",
             )}
           >
-            {nav.getStarted.label}
+            {nav.walkthrough.label}
           </a>
           <button
             ref={menuButtonRef}
@@ -165,7 +165,7 @@ export function Nav() {
             aria-expanded={menuOpen}
             aria-controls={menuId}
             onClick={() => setMenuOpen((open) => !open)}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-ink/15 bg-brand-blue/[0.04] transition-colors hover:border-brand-ink/30 hover:text-[#3A5FDC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none lg:hidden"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-ink/15 bg-home-card transition-colors hover:border-brand-ink/30 hover:text-[#3A5FDC] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue motion-reduce:transition-none lg:hidden"
           >
             {menuOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -176,7 +176,7 @@ export function Nav() {
           <div
             id={menuId}
             hidden={!menuOpen}
-            className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-b border-brand-ink/15 bg-[#F5F5F7] shadow-card lg:hidden"
+            className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-b border-brand-ink/15 bg-home-card shadow-card lg:hidden"
           >
             <ul className="mx-auto flex max-w-7xl flex-col gap-1 px-6 py-4">
               {nav.anchors.map((item) => (
@@ -191,7 +191,7 @@ export function Nav() {
                       navLink,
                       "w-full justify-between text-base",
                       activeSection === item.href &&
-                        "bg-brand-blue/[0.06] text-[#3A5FDC]",
+                        "bg-home-band text-[#3352C8]",
                     )}
                   >
                     {item.label}
@@ -211,6 +211,15 @@ export function Nav() {
                   className={cn(navLink, "w-full text-base")}
                 >
                   {nav.signIn.label}
+                </a>
+                <a
+                  href={nav.walkthrough.href}
+                  className={cn(
+                    buttonVariants({ variant: "primary", size: "md" }),
+                    "mt-2 w-full rounded-xl bg-[#3A5FDC] text-white hover:bg-[#3352C8] sm:hidden",
+                  )}
+                >
+                  {nav.walkthrough.label}
                 </a>
               </li>
             </ul>
