@@ -19,6 +19,9 @@ function routes(dir: string, prefix = ""): string[] {
 }
 
 const staticRoutes = new Set(routes(appDir).filter((r) => !r.includes("[")));
+// The one place a segment may mention the CRM: this coming-soon line, word for word.
+const crmNote =
+  "MiniBrief CRM for print and apparel shops is coming soon, and you can request a walkthrough on the homepage.";
 const guideSlugs = new Set(guides.map((g) => g.slug));
 
 // Test-only fixture. Never put this in content/for.
@@ -44,10 +47,11 @@ test("bad slugs, missing fields, pain and guide counts, and duplicates are rejec
   assert.equal(getSegment([fixture], "missing"), undefined);
 });
 
-test("the registry has exactly the 3 segments, with unique slugs", () => {
+test("the registry has exactly the 4 segments, with unique slugs", () => {
   const listed = listSegments(segments);
   assert.deepEqual(listed.map((s) => s.slug).sort(), [
     "agencies-and-consultancies",
+    "print-and-apparel-shops",
     "real-estate-agents",
     "trades-and-local-services",
   ]);
@@ -77,7 +81,7 @@ test("copy has no banned words and the only storage line is the allowed one", ()
       segment.title,
       segment.name,
       segment.description,
-      segment.intro,
+      segment.slug === "print-and-apparel-shops" ? segment.intro.replace(crmNote, "") : segment.intro,
       ...segment.pains.flatMap((p) => [p.pain, p.body]),
     ]
       .join("\n")

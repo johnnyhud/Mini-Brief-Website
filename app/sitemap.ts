@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/security", priority: 0.8, changeFrequency: "monthly" },
     { path: "/how-it-works", priority: 0.7, changeFrequency: "monthly" },
     { path: "/why-minibrief", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/for/print-and-apparel-shops", priority: 0.6, changeFrequency: "monthly" },
     { path: "/for/real-estate-agents", priority: 0.6, changeFrequency: "monthly" },
     { path: "/for/agencies-and-consultancies", priority: 0.6, changeFrequency: "monthly" },
     { path: "/for/trades-and-local-services", priority: 0.6, changeFrequency: "monthly" },
