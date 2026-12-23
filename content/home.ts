@@ -24,7 +24,7 @@ export const hero = {
   pill: "MiniBrief CRM · Coming soon",
   eyebrow: "For custom print, embroidery & decorated apparel shops",
   h1: "From customer email to shipped order, in one shop workspace.",
-  sub: "MiniBrief brings your team inbox and your apparel shop CRM into one workspace. Stop hopping between Outlook, Printavo and spreadsheets to move a job forward.",
+  sub: "MiniBrief brings your team inbox and your apparel shop CRM into one workspace. Stop hopping between tools to move a job forward.",
   primary: { label: WALKTHROUGH, href: WALKTHROUGH_MAILTO },
   secondary: { label: APPLY, href: "#founding" },
 } as const;
@@ -48,7 +48,7 @@ export const crm = {
 
 export const switching = {
   id: "switching",
-  h2: "Built by a shop owner, for shops that have outgrown Printavo and spreadsheets.",
+  h2: "Built by a shop owner, for shops that have outgrown spreadsheets.",
   body: "MiniBrief comes from running a decorated apparel business, where email, quotes, orders and shipping all lived in different tools. We're building the one workspace we wanted on our own floor.",
   points: [
     "Your email and your orders, side by side.",
@@ -313,7 +313,7 @@ export const footer = {
 export const metadata = {
   title: "MiniBrief: Mail + CRM for print and apparel shops",
   description:
-    "The team inbox, quotes, orders, live S&S Activewear and SanMar catalogs, work orders, warehouse and shipping for custom print, embroidery and apparel shops, in one workspace.",
+    "Your team inbox and your shop's CRM in one workspace, for custom print, embroidery and apparel shops. MiniBrief CRM is coming soon. Book a 15-min walkthrough to see it live.",
 } as const;
 
 export interface DemoVideoConfig {

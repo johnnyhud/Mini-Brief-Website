@@ -23,8 +23,8 @@ export const faq = {
       a: "S&S Activewear and SanMar, through your shop's own accounts. Book a 15-min walkthrough to see it live.",
     },
     {
-      q: "Can I bring my Printavo data?",
-      a: "Yes. Your customers and orders can come with you. Book a 15-min walkthrough and we'll show you how.",
+      q: "Can I bring my existing customers and orders?",
+      a: "Yes. They can come with you. Book a 15-min walkthrough and we'll show you how.",
     },
     {
       q: "What does it cost?",
